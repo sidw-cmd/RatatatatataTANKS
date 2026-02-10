@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Танки онлайн (2D)</title>
+  <style>
+    body { margin: 0; background:#111; color:#ddd; font-family: system-ui, Arial; }
+    #wrap { display:flex; justify-content:center; align-items:center; height:100vh; }
+    canvas { background:#1a1a1a; border:1px solid #333; border-radius:10px; }
+    #hud {
+      position: fixed; left: 12px; top: 10px; line-height: 1.35;
+      background: rgba(0,0,0,.4); padding: 8px 10px; border-radius: 10px;
+      border: 1px solid rgba(255,255,255,.08);
+    }
+    .small { opacity: .8; font-size: 12px; }
+  </style>
+</head>
+<body>
+  <div id="hud">
+    <div><b>2D Танки онлайн</b></div>
+    <div class="small">WASD — движение • Мышь — поворот • ЛКМ/Space — выстрел</div>
+    <div id="status" class="small">Подключение...</div>
+  </div>
+
+  <div id="wrap">
+    <canvas id="c" width="900" height="600"></canvas>
+  </div>
+
+  <script src="./client.js"></script>
+</body>
+</html>
